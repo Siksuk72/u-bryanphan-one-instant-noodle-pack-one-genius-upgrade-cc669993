@@ -8,6 +8,7 @@ of instant noodles into a restaurant-grade bowl.
 
 from pathlib import Path
 
+# Second-pass note: the upgrade is one pot, one spoon, no extra shopping.
 SENTENCE = "Melt a knob of butter and a spoonful of miso into the just-made broth and watch it turn glossy, savoury and silk-smooth \u2014 a ramen-shop bowl from one packet."
 
 def main() -> None:
